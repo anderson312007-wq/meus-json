@@ -1,6 +1,7 @@
 {
-  "timestamp": "2026-12-05T22:53:59.766Z",
-  "entregador": "Anderson Máximo",
+  "entregador": "COOP E MATR",
+  "nomeCliente": "LABORATORIO",
+  "imagemAppUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663523209457/naNfnuAjbzBMBkVQ.jpg",
   "pendentes": [
     {
       "id": 1796511219761.0933,
@@ -80,5 +81,6 @@
       "distanciaAcumulada": 0
     }
   ],
-  "concluidas": []
+  "concluidas": [],
+  "dataExportacao": "05/12/2026, 19:59:52"
 }
